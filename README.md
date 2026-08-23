@@ -4,7 +4,7 @@ A Java-based client-server file sharing application that enables authenticated u
 
 ---
 
-## 📌 Overview
+## Overview
 
 This project was developed to explore the fundamentals of distributed systems and network programming in Java. Users must first authenticate with the server before gaining access to the available files. Once authenticated, clients can retrieve a list of shared files and download them over a TCP connection.
 
@@ -12,7 +12,7 @@ The server is capable of handling multiple client connections concurrently by as
 
 ---
 
-## ✨ Features
+##  Features
 
 * User authentication
 * Multi-client support
@@ -57,7 +57,7 @@ Each client maintains a single socket connection with the server throughout the 
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 src
@@ -82,7 +82,7 @@ src
 
 ---
 
-## 🔄 Communication Flow
+##  Communication Flow
 
 ### 1. Client Authentication
 
@@ -131,9 +131,6 @@ Server:
 
 The client requests a specific file.
 
-```text
-DOWNLOAD 2
-```
 
 The server:
 
@@ -145,7 +142,7 @@ The client reconstructs the file inside the local download directory.
 
 ---
 
-## 🔑 Networking Concepts Demonstrated
+##  Networking Concepts Demonstrated
 
 * TCP socket programming
 * Client-server architecture
@@ -158,7 +155,7 @@ The client reconstructs the file inside the local download directory.
 
 ---
 
-## 📚 What I Learned
+##  What I Learned
 
 Through this project I gained practical experience with:
 
@@ -172,7 +169,7 @@ Through this project I gained practical experience with:
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 * Password hashing
 * User registration
@@ -187,7 +184,7 @@ Through this project I gained practical experience with:
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Mayibongwe Sabatha**
 
